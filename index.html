@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truong Le Anh Tu</title>
+<meta name="claude:search" content="Personal portfolio of an information technology undergraduate who builds web applications and runs machine-learning research, readable in English or Vietnamese. Dark modern layout with a large portrait, key figures, about, education, a dated timeline, skills, two projects with figures and results, and three Google certificates with course lists and verification links. Similar to an online résumé or CV website.">
+<meta name="theme-color" content="#0c0f14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>try{const l=localStorage.getItem('lang');if(l==='vi'||l==='en'){document.documentElement.dataset.lang=l;document.documentElement.lang=l}}catch(e){}</script>
+<style>
+:root{color-scheme:dark;--bg:#0c0f14;--bg2:#12161d;--card:#161b23;--line:#262d38;--ink:#f1efe9;--mute:#9aa3af;--acc:#ff7a59;--acc2:#7cc4ff}
+:root[data-lang=en] .vi,:root[data-lang=vi] .en{display:none!important}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+a{color:var(--acc2);text-underline-offset:3px;text-decoration-thickness:1px;transition:color .15s}
+a:hover{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:#111;padding:8px 14px;z-index:9;border-radius:8px}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:"Be Vietnam Pro",Inter,system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:23px;line-height:1.2;letter-spacing:-.01em}
+p{margin:0 0 14px;max-width:66ch}
+code{font-size:.92em;background:#1f2630;padding:1px 6px;border-radius:5px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}
+
+header{position:sticky;top:0;z-index:5;background:#0c0f14d9;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.tab{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--acc);color:#14100e;font:700 15px/1 "Be Vietnam Pro",sans-serif;text-decoration:none}
+.tab:hover{color:#14100e;background:#ff9677}
+header nav{margin-left:auto;display:flex;gap:4px;font-size:14.5px;overflow-x:auto;scrollbar-width:none}
+header nav a{color:var(--mute);text-decoration:none;padding:8px 12px;border-radius:999px;white-space:nowrap;flex:none;transition:color .15s,background-color .15s}
+header nav a:hover{color:var(--ink);background:#1c222b}
+header nav a.on{color:var(--ink);background:#1f2630}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
+.lang button{min-width:42px;min-height:34px;border:0;border-radius:999px;background:transparent;color:var(--mute);font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 78% 45%,#ff7a5926,transparent 70%),radial-gradient(40% 50% at 10% 0%,#7cc4ff14,transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);padding-block:clamp(44px,7vw,96px);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:22px;background:#12161dcc}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px #ff7a5933}
+.hero h1{font-size:clamp(44px,6.6vw,84px);line-height:.98;letter-spacing:-.035em;margin-bottom:22px}
+.hero h1 span{display:block;color:var(--mute)}
+.lede{font-size:clamp(17.5px,1.6vw,20px);line-height:1.6;color:#d3d7dd;max-width:40ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 40px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:#161b23;transition:background-color .15s,border-color .15s,color .15s}
+.btn:hover{color:var(--ink);border-color:#3a4452;background:#1d232d}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:#14100e}
+.btn.solid:hover{background:#ff9677;border-color:#ff9677;color:#14100e}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.figs div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.figs b{display:block;font:700 clamp(24px,2.6vw,32px)/1.1 "Be Vietnam Pro",sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.figs div:first-child b{color:var(--acc)}
+.figs span{font-size:13px;color:var(--mute);line-height:1.35;display:block;margin-top:4px}
+.portrait{margin:0;position:relative;justify-self:center;width:min(100%,420px)}
+.portrait::before{content:"";position:absolute;inset:8% -6% -4% 6%;border-radius:32px;background:linear-gradient(150deg,var(--acc),#ff7a5900 75%);opacity:.55}
+.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:28px;border:1px solid #ffffff1f;box-shadow:0 30px 80px #0009}
+
+section{padding-block:clamp(56px,8vw,104px)}
+section:nth-of-type(even){background:var(--bg2);border-block:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:clamp(20px,4vw,56px)}
+.label{display:block;font-size:13.5px;font-weight:600;color:var(--acc);margin-bottom:10px}
+.about p{font-size:17.5px;color:#d3d7dd}
+.about p:first-child{font:600 clamp(22px,2.4vw,30px)/1.35 "Be Vietnam Pro",sans-serif;letter-spacing:-.015em;color:var(--ink)}
+
+.edu{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3.4vw,36px)}
+.edu .sub{color:var(--mute);margin:8px 0 14px}
+.edu p{color:#d3d7dd}
+.edu .gpa{text-align:center;background:#ff7a5914;border:1px solid #ff7a5940;border-radius:20px;padding:18px 26px}
+.edu .gpa b{display:block;font:700 clamp(44px,6vw,60px)/1 "Be Vietnam Pro",sans-serif;color:var(--acc);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.edu .gpa span{font-size:13px;color:var(--mute)}
+
+ol.tl{list-style:none;margin:0;padding:0 0 0 22px;position:relative}
+ol.tl::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;width:2px;background:var(--line)}
+ol.tl li{position:relative;display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:16px;padding:12px 0 18px}
+ol.tl li::before{content:"";position:absolute;left:-22px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid #4a5464}
+ol.tl li.key::before{border-color:var(--acc);background:var(--acc);box-shadow:0 0 0 5px #ff7a5926}
+ol.tl time{font-weight:600;color:var(--mute);font-variant-numeric:tabular-nums}
+ol.tl li.key time{color:var(--acc)}
+ol.tl p{margin:0;font-weight:500}
+ol.tl small{display:block;color:var(--mute);font-size:14px;font-weight:400;margin-top:4px}
+
+dl.skills{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+dl.skills div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+dl.skills dt{font-weight:600;margin-bottom:10px;color:var(--ink)}
+dl.skills dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+dl.skills dd span.t{font-size:13.5px;padding:4px 11px;border-radius:999px;background:#1f2630;border:1px solid #2c3440;color:#d3d7dd}
+
+.proj{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(16px,2.6vw,28px);margin-bottom:28px}
+.proj:last-child{margin:0}
+.proj figure{margin:0}
+.proj img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.proj figcaption{font-size:13px;color:var(--mute);padding-top:10px}
+.kind{display:inline-block;font-size:13px;color:var(--acc);font-weight:600;background:#ff7a5914;border:1px solid #ff7a5933;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.proj h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:8px}
+.stack{font-size:14px;color:var(--mute);margin:0 0 16px}
+.kf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 18px}
+.kf div{background:#1c222b;border-radius:14px;padding:10px 12px}
+.kf b{display:block;font:700 21px/1.15 "Be Vietnam Pro",sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kf span{font-size:12.5px;color:var(--mute);line-height:1.3;display:block;margin-top:2px}
+.proj p,.proj li{color:#d3d7dd}
+.proj ul{margin:0 0 18px;padding-left:18px}
+.proj li{margin-bottom:7px}
+.proj li::marker{color:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;transition:border-color .15s,background-color .15s}
+.links a:hover{border-color:var(--acc);color:var(--ink);background:#ff7a5914}
+.links a:first-child{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.links a:first-child:hover{background:var(--acc);border-color:var(--acc);color:#14100e}
+
+.bars{margin:6px 0 6px;background:#1c222b;border-radius:16px;padding:14px 16px}
+.bars .t{font-size:13.5px;font-weight:600;margin-bottom:10px}
+.bars .r{display:grid;grid-template-columns:130px minmax(0,1fr) 50px;gap:12px;align-items:center;font-size:13.5px;padding:4px 0;color:#d3d7dd}
+.bars .r>span:nth-child(2){background:#262d38;border-radius:999px;overflow:hidden}
+.bars i{display:block;height:10px;border-radius:999px;background:var(--acc2)}
+.bars .r.top i{background:var(--acc)}
+.bars em{font-style:normal;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--mute)!important;margin-top:8px}
+
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.cert:hover{border-color:#3a4452;transform:translateY(-3px)}
+.cert>button{display:block;width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in}
+.cert img{display:block;width:100%;height:auto}
+.cert h3{font-size:18.5px;margin:16px 4px 4px}
+.cert p{font-size:13.5px;color:var(--mute);margin:0 4px 12px}
+.cert>a{margin:0 4px;font-weight:600;font-size:14.5px}
+.cert details{border-top:1px solid var(--line);margin:12px 4px 0}
+.cert summary{cursor:pointer;padding:10px 0 2px;font-size:14px;font-weight:500;min-height:44px;display:flex;align-items:center;color:var(--mute)}
+.cert summary:hover{color:var(--ink)}
+.cert ol{margin:0 0 6px;padding-left:20px;font-size:13.5px;color:#d3d7dd}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1000px);overscroll-behavior:contain}
+dialog::backdrop{background:#05070acc;backdrop-filter:blur(4px)}
+dialog img{display:block;width:100%;height:auto;border-radius:14px}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;padding:10px 0;font-weight:600}
+dialog button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #ffffff40;background:#161b23;color:#fff;font:inherit;cursor:pointer}
+dialog button:hover{background:#fff;color:#000}
+
+.contact{background:radial-gradient(50% 80% at 85% 100%,#ff7a591f,transparent 70%)}
+.contact .big{font:700 clamp(24px,4vw,46px)/1.15 "Be Vietnam Pro",sans-serif;letter-spacing:-.025em;margin:0 0 18px;overflow-wrap:anywhere}
+.contact .big a{color:var(--ink);text-decoration:none;background:linear-gradient(var(--acc),var(--acc)) 0 100%/100% 3px no-repeat}
+.contact .big a:hover{color:var(--acc)}
+footer{border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
+footer .wrap{padding-block:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media(max-width:960px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .portrait{max-width:320px;order:-1;justify-self:start}
+ .head,.proj{grid-template-columns:minmax(0,1fr)}
+ .certs{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+}
+@media(max-width:760px){
+ header .wrap{flex-wrap:wrap;gap:0 12px;padding-block:10px}
+ header nav{order:3;width:100%;margin:8px 0 0}
+ .lang{margin-left:auto}
+ html{scroll-padding-top:124px}
+ dl.skills{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .figs,.kf{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .portrait{max-width:220px}
+ ol.tl li{grid-template-columns:minmax(0,1fr);gap:2px}
+ .edu{grid-template-columns:minmax(0,1fr)}.edu .gpa{text-align:left}
+ .bars .r{grid-template-columns:96px minmax(0,1fr) 46px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.cert:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="vi">Bỏ qua tới nội dung</span></a>
+<header>
+ <div class="wrap">
+  <a class="tab" href="#main" aria-label="Truong Le Anh Tu, back to top">TT</a>
+  <nav aria-label="Sections" id="nav">
+   <a href="#about"><span class="en">About</span><span class="vi">Giới thiệu</span></a>
+   <a href="#education"><span class="en">Education</span><span class="vi">Học vấn</span></a>
+   <a href="#timeline"><span class="en">Timeline</span><span class="vi">Mốc thời gian</span></a>
+   <a href="#skills"><span class="en">Skills</span><span class="vi">Kỹ năng</span></a>
+   <a href="#projects"><span class="en">Projects</span><span class="vi">Dự án</span></a>
+   <a href="#certificates"><span class="en">Certificates</span><span class="vi">Chứng chỉ</span></a>
+   <a href="#contact"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+   <button type="button" id="lang-en" data-l="en" aria-pressed="true">EN</button>
+   <button type="button" id="lang-vi" data-l="vi" aria-pressed="false">VI</button>
+  </div>
+ </div>
+</header>
+
+<main id="main">
+ <div class="hero">
+  <div class="wrap">
+   <div>
+    <p class="kick"><i aria-hidden="true"></i><span class="en">Full-stack web · Machine learning research</span><span class="vi">Web full-stack · Nghiên cứu học máy</span></p>
+    <h1>Truong <span>Le Anh Tu</span></h1>
+    <p class="lede"><span class="en">Information Technology undergraduate at the University of Information Technology, VNU-HCM. I build full-stack web applications in TypeScript and run machine-learning experiments in Python.</span><span class="vi">Sinh viên ngành Công nghệ Thông tin, Trường Đại học Công nghệ Thông tin, ĐHQG-HCM. Tôi phát triển ứng dụng web full-stack bằng TypeScript và thực hiện các thí nghiệm học máy bằng Python.</span></p>
+    <div class="cta">
+     <a class="btn solid" href="#projects"><span class="en">View projects</span><span class="vi">Xem dự án</span></a>
+     <a class="btn" href="https://github.com/tus269">GitHub</a>
+     <a class="btn" href="mailto:truongleanhtuk6@gmail.com">Email</a>
+    </div>
+    <div class="figs">
+     <div><b>8.99</b><span class="en">GPA out of 10</span><span class="vi">GPA thang 10</span></div>
+     <div><b>2028</b><span class="en">Expected graduation</span><span class="vi">Dự kiến tốt nghiệp</span></div>
+     <div><b>2</b><span class="en">Public projects</span><span class="vi">Dự án công khai</span></div>
+     <div><b>3</b><span class="en">Google certificates</span><span class="vi">Chứng chỉ Google</span></div>
+    </div>
+   </div>
+   <figure class="portrait">
+    <img src="img/portrait.jpg" width="720" height="960" fetchpriority="high" alt="Portrait of Truong Le Anh Tu">
+   </figure>
+  </div>
+ </div>
+
+ <section id="about">
+  <div class="wrap head">
+   <div><span class="label"><span class="en">Who I am</span><span class="vi">Tôi là ai</span></span><h2><span class="en">About</span><span class="vi">Giới thiệu</span></h2></div>
+   <div class="about">
+    <p class="en">I am a third-year IT student. Both of my projects end in a measurable result: a judge that returns a verdict, a model that scores higher or doesn't.</p>
+    <p class="vi">Tôi là sinh viên năm ba ngành CNTT. Cả hai dự án của tôi đều có kết quả đo được: một hệ thống chấm trả về kết luận đúng sai, một mô hình có điểm cao hơn hoặc không.</p>
+    <p class="en">On the web side I built CodeCampus, an online judge that grades Python and JavaScript in the visitor's browser and runs on free hosting tiers. On the research side I ran a preregistered study of knowledge distillation for a 2.49M-parameter deepfake detector and wrote it up for IEEE Access, including the replications that did not hold up.</p>
+    <p class="vi">Về web, tôi xây dựng CodeCampus, một online judge chấm bài Python và JavaScript ngay trên trình duyệt của người dùng và vận hành trên các gói hosting miễn phí. Về nghiên cứu, tôi thực hiện một nghiên cứu đăng ký trước về chưng cất tri thức cho mô hình phát hiện deepfake 2,49 triệu tham số và viết thành bài nộp IEEE Access, kể cả những lần lặp lại cho kết quả yếu hơn.</p>
+   </div>
+  </div>
+ </section>
+
+ <section id="education">
+  <div class="wrap head">
+   <div><span class="label"><span class="en">Where I study</span><span class="vi">Nơi tôi học</span></span><h2><span class="en">Education</span><span class="vi">Học vấn</span></h2></div>
+   <div class="edu">
+    <div>
+     <h3><span class="en">University of Information Technology (UIT), VNU-HCM</span><span class="vi">Trường Đại học Công nghệ Thông tin (UIT), ĐHQG-HCM</span></h3>
+     <div class="sub"><span class="en">Information Technology · 2024 – 2028 (expected)</span><span class="vi">Ngành Công nghệ Thông tin · 2024 – 2028 (dự kiến)</span></div>
+     <p style="margin:0"><span class="en">Alongside coursework, I maintain two independent projects on GitHub: a live online judge and a preregistered deep-learning study submitted to IEEE Access.</span><span class="vi">Song song với việc học, tôi duy trì hai dự án độc lập trên GitHub: một online judge đang chạy thực tế và một nghiên cứu học sâu đăng ký trước, đã nộp cho IEEE Access.</span></p>
+    </div>
+    <div class="gpa"><b>8.99</b><span class="en">Cumulative GPA / 10</span><span class="vi">GPA tích lũy / 10</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="timeline">
+  <div class="wrap head">
+   <div><span class="label"><span class="en">So far</span><span class="vi">Chặng đường</span></span><h2><span class="en">Timeline</span><span class="vi">Mốc thời gian</span></h2></div>
+   <ol class="tl">
+    <li><time datetime="2024">2024</time><p><span class="en">Started the Information Technology programme at UIT.</span><span class="vi">Bắt đầu học ngành Công nghệ Thông tin tại UIT.</span></p></li>
+    <li><time datetime="2026-09"><span class="en">Sep 2026</span><span class="vi">09/2026</span></time><p><span class="en">Completed three Google programmes on Coursera</span><span class="vi">Hoàn thành ba chương trình của Google trên Coursera</span><small><span class="en">Data Analysis with Python (Sep 17), AI Essentials (Sep 20), Google AI Professional Certificate (Sep 24)</span><span class="vi">Data Analysis with Python (17/9), AI Essentials (20/9), Google AI Professional Certificate (24/9)</span></small></p></li>
+    <li><time datetime="2026-11-10"><span class="en">Nov 2026</span><span class="vi">11/2026</span></time><p><span class="en">Started building CodeCampus</span><span class="vi">Bắt đầu xây dựng CodeCampus</span></p></li>
+    <li class="key"><time datetime="2026-11-23"><span class="en">Nov 23, 2026</span><span class="vi">23/11/2026</span></time><p><span class="en">Locked the deepfake study's preregistration</span><span class="vi">Khóa bản đăng ký trước của nghiên cứu deepfake</span><small><span class="en">Hypotheses, seeds, margin and held-out frame lists fixed and hash-locked before the registered run.</span><span class="vi">Giả thuyết, seed, ngưỡng và danh sách frame giữ lại được cố định và khóa bằng hash trước lần chạy chính thức.</span></small></p></li>
+    <li class="key"><time datetime="2026-12"><span class="en">Dec 2026</span><span class="vi">12/2026</span></time><p><span class="en">Released the paper repository and launched CodeCampus</span><span class="vi">Công khai repo bài báo và đưa CodeCampus lên chạy thực tế</span><small><span class="en">Manuscript and supplement submitted to IEEE Access; CodeCampus live at codecampus-vn.vercel.app.</span><span class="vi">Bản thảo và phụ lục nộp IEEE Access; CodeCampus chạy tại codecampus-vn.vercel.app.</span></small></p></li>
+   </ol>
+  </div>
+ </section>
+
+ <section id="skills">
+  <div class="wrap head">
+   <div><span class="label"><span class="en">What I use</span><span class="vi">Công cụ tôi dùng</span></span><h2><span class="en">Skills</span><span class="vi">Kỹ năng</span></h2></div>
+   <dl class="skills">
+    <div><dt><span class="en">Languages</span><span class="vi">Ngôn ngữ</span></dt><dd><span class="t">TypeScript</span><span class="t">JavaScript</span><span class="t">Python</span><span class="t">SQL</span></dd></div>
+    <div><dt>Web</dt><dd><span class="t">React 19</span><span class="t">Node.js</span><span class="t">Tailwind CSS</span><span class="t">Vite</span><span class="t">Web Workers</span><span class="t">Pyodide (WebAssembly)</span></dd></div>
+    <div><dt><span class="en">Machine learning</span><span class="vi">Học máy</span></dt><dd><span class="en" style="display:contents"><span class="t">PyTorch</span><span class="t">timm</span><span class="t">knowledge distillation</span><span class="t">Grad-CAM</span></span><span class="vi" style="display:contents"><span class="t">PyTorch</span><span class="t">timm</span><span class="t">chưng cất tri thức</span><span class="t">Grad-CAM</span></span></dd></div>
+    <div><dt><span class="en">Data analysis</span><span class="vi">Phân tích dữ liệu</span></dt><dd><span class="t">NumPy</span><span class="t">pandas</span><span class="t">Jupyter</span><span class="t">Google Colab</span></dd></div>
+    <div><dt><span class="en">Databases & infra</span><span class="vi">CSDL & hạ tầng</span></dt><dd><span class="t">SQLite</span><span class="t">Turso (libSQL)</span><span class="t">Vercel</span><span class="t">Docker</span><span class="t">GitHub Actions</span></dd></div>
+    <div><dt><span class="en">Testing</span><span class="vi">Kiểm thử</span></dt><dd><span class="t">Vitest</span><span class="t">React Testing Library</span><span class="t">Playwright</span><span class="t">axe-core</span><span class="t">Lighthouse CI</span></dd></div>
+    <div><dt><span class="en">Research practice</span><span class="vi">Nghiên cứu</span></dt><dd><span class="en" style="display:contents"><span class="t">Preregistration</span><span class="t">seed-paired statistics</span><span class="t">LaTeX</span><span class="t">Quarto</span></span><span class="vi" style="display:contents"><span class="t">Đăng ký trước</span><span class="t">thống kê ghép cặp theo seed</span><span class="t">LaTeX</span><span class="t">Quarto</span></span></dd></div>
+   </dl>
+  </div>
+ </section>
+
+ <section id="projects">
+  <div class="wrap">
+   <h2 style="margin-bottom:36px"><span class="en">Selected projects</span><span class="vi">Dự án tiêu biểu</span></h2>
+
+   <article class="proj">
+    <figure>
+     <img src="img/codecampus.jpg" width="1200" height="717" loading="lazy" alt="CodeCampus workspace: problem statement on the left, Python editor and an Accepted verdict on the right">
+     <figcaption><span class="en">The workspace after an accepted submission on Two Sum.</span><span class="vi">Màn hình làm bài sau khi nộp Two Sum và được Accepted.</span></figcaption>
+    </figure>
+    <div>
+     <div class="kind"><span class="en">Web application · live</span><span class="vi">Ứng dụng web · đang chạy</span></div>
+     <h3>CodeCampus</h3>
+     <div class="stack" translate="no">TypeScript, React 19, Node.js, Turso, Gemini API</div>
+     <div class="kf">
+      <div><b>65</b><span class="en">problems</span><span class="vi">bài tập</span></div>
+      <div><b>239</b><span class="en">test cases</span><span class="vi">test case</span></div>
+      <div><b>167</b><span class="en">automated tests</span><span class="vi">test tự động</span></div>
+      <div><b>$0</b><span class="en">monthly hosting</span><span class="vi">chi phí/tháng</span></div>
+     </div>
+     <p><span class="en">An online judge for practising algorithms in Python and JavaScript, with an English and Vietnamese interface, XP and levels, a leaderboard and a discussion forum.</span><span class="vi">Online judge để luyện thuật toán bằng Python và JavaScript, giao diện tiếng Anh và tiếng Việt, có XP, cấp độ, bảng xếp hạng và diễn đàn.</span></p>
+     <ul class="en">
+      <li>Submissions run in a Web Worker in the visitor's browser, with Pyodide for Python. The server sends test inputs only and keeps the expected outputs; 109 of the test cases are hidden.</li>
+      <li>A Gemini-based tutor gives hints; the server drops any reply that contains a complete solution.</li>
+      <li>One database interface over <code translate="no">node:sqlite</code> and Turso, with the Vitest suite run against both drivers alongside Playwright end-to-end and axe-core accessibility checks.</li>
+     </ul>
+     <ul class="vi">
+      <li>Bài nộp chạy trong Web Worker trên trình duyệt người dùng, Python chạy bằng Pyodide. Server chỉ gửi input và giữ lại output đúng; 109 test case được ẩn.</li>
+      <li>Trợ lý dùng Gemini chỉ đưa gợi ý; server loại bỏ mọi câu trả lời chứa lời giải hoàn chỉnh.</li>
+      <li>Một lớp CSDL dùng chung cho <code translate="no">node:sqlite</code> và Turso; bộ test Vitest chạy trên cả hai driver, kèm kiểm thử Playwright và kiểm tra khả năng truy cập bằng axe-core.</li>
+     </ul>
+     <div class="links">
+      <a href="https://codecampus-vn.vercel.app"><span class="en">Live demo</span><span class="vi">Xem demo</span></a>
+      <a href="https://github.com/tus269/CodeCampus"><span class="en">Source code</span><span class="vi">Mã nguồn</span></a>
+     </div>
+    </div>
+   </article>
+
+   <article class="proj">
+    <figure>
+     <img src="img/deepfake.jpg" width="1400" height="680" loading="lazy" alt="Grad-CAM maps of the baseline and the distilled student on FF++, Celeb-DF v2 and WildDeepfake face crops">
+     <figcaption><span class="en">Grad-CAM maps of the baseline and the distilled model on three datasets.</span><span class="vi">Bản đồ Grad-CAM của mô hình gốc và mô hình chưng cất trên ba bộ dữ liệu.</span></figcaption>
+    </figure>
+    <div>
+     <div class="kind"><span class="en">Research · manuscript submitted to IEEE Access</span><span class="vi">Nghiên cứu · bản thảo đã nộp IEEE Access</span></div>
+     <h3><span class="en">Foundation-model distillation for a lightweight deepfake detector</span><span class="vi">Chưng cất foundation model cho bộ phát hiện deepfake nhẹ</span></h3>
+     <div class="stack" translate="no">Python, PyTorch, timm, Google Colab</div>
+     <div class="kf">
+      <div><b>2.49M</b><span class="en">parameters</span><span class="vi">tham số</span></div>
+      <div><b>9</b><span class="en">datasets</span><span class="vi">bộ dữ liệu</span></div>
+      <div><b>14</b><span class="en">preregistered addenda</span><span class="vi">phụ lục đăng ký trước</span></div>
+      <div><b>2.5–4×</b><span class="en">faster on CPU</span><span class="vi">nhanh hơn trên CPU</span></div>
+     </div>
+     <p><span class="en">I trained MobileNetV4-Conv-Small on FaceForensics++ c23 and compared knowledge distillation from a frozen GenD CLIP ViT-L/14 teacher with four other training changes. Each follow-up session was specified in an addendum committed before it ran.</span><span class="vi">Tôi huấn luyện MobileNetV4-Conv-Small trên FaceForensics++ c23 và so sánh chưng cất tri thức từ teacher GenD CLIP ViT-L/14 (đóng băng) với bốn cách huấn luyện khác. Mỗi phiên chạy tiếp theo đều được mô tả trong một phụ lục commit trước khi chạy.</span></p>
+     <div class="bars" id="bars">
+      <div class="t"><span class="en">Distillation gain over baseline, video AUROC points</span><span class="vi">Mức tăng AUROC (điểm, mức video) của chưng cất so với baseline</span></div>
+      <div class="r top"><span><span class="en">S1, registered</span><span class="vi">S1, đăng ký</span></span><span><i style="width:100%"></i></span><em>+3.41</em></div>
+      <div class="r"><span><span class="en">S6, new seeds</span><span class="vi">S6, seed mới</span></span><span><i style="width:23.2%"></i></span><em>+0.79</em></div>
+      <div class="r"><span><span class="en">S7, rerun</span><span class="vi">S7, chạy lại</span></span><span><i style="width:29.6%"></i></span><em>+1.01</em></div>
+      <div class="r"><span><span class="en">Pooled, 12 pairs</span><span class="vi">Gộp 12 cặp</span></span><span><i style="width:51%"></i></span><em>+1.74</em></div>
+     </div>
+     <p class="note"><span class="en">Mean of Celeb-DF v2, DFDC and DFDC Preview, seed-paired.</span><span class="vi">Trung bình trên Celeb-DF v2, DFDC và DFDC Preview, ghép cặp theo seed.</span></p>
+     <p><span class="en">The registered run gained 3.41 points, but replications gained about one point and the session-aware interval includes zero; the paper reports both. With distillation, the small model matches EfficientNet-B0 at video level and runs 2.5–4× faster on one CPU thread.</span><span class="vi">Lần chạy đăng ký tăng 3,41 điểm, nhưng các lần lặp lại chỉ tăng khoảng 1 điểm và khoảng tin cậy theo phiên chứa 0; bài báo báo cáo cả hai. Khi có chưng cất, mô hình nhỏ ngang EfficientNet-B0 ở mức video và chạy nhanh hơn 2,5–4 lần trên một luồng CPU.</span></p>
+     <div class="links">
+      <a href="https://github.com/tus269/lightweight-deepfake-detection"><span class="en">Paper, notebooks and results</span><span class="vi">Bài báo, notebook và kết quả</span></a>
+     </div>
+    </div>
+   </article>
+  </div>
+ </section>
+
+ <section id="certificates">
+  <div class="wrap">
+   <h2 style="margin-bottom:28px"><span class="en">Certificates</span><span class="vi">Chứng chỉ</span></h2>
+   <div class="certs" id="certs">
+    <article class="cert">
+     <button type="button" aria-label="Enlarge the Google AI certificate"><img src="img/cert1.jpg" width="812" height="627" loading="lazy" alt="Google AI Professional Certificate issued to Truong Le Anh Tu"></button>
+     <h3>Google AI</h3>
+     <p><span class="en">Google via Coursera · Professional Certificate</span><span class="vi">Google qua Coursera · Professional Certificate</span><br><span class="en">Completed September 24, 2026</span><span class="vi">Hoàn thành 24/09/2026</span></p>
+     <a href="https://coursera.org/verify/professional-cert/0WR7OHVGM8CA"><span class="en">Verify on Coursera</span><span class="vi">Xác minh trên Coursera</span></a>
+     <details><summary><span class="en">8 courses</span><span class="vi">8 khóa học</span></summary><ol translate="no"><li>AI Fundamentals</li><li>AI for Brainstorming and Planning</li><li>AI for Research and Insights</li><li>AI for Writing and Communicating</li><li>AI for Content Creation</li><li>AI for Data Analysis</li><li>AI for App Building</li><li>AI for App Deployment</li></ol></details>
+    </article>
+    <article class="cert">
+     <button type="button" aria-label="Enlarge the Google AI Essentials certificate"><img src="img/cert2.jpg" width="812" height="627" loading="lazy" alt="Google AI Essentials certificate issued to Truong Le Anh Tu"></button>
+     <h3>Google AI Essentials</h3>
+     <p><span class="en">Google via Coursera · Specialization</span><span class="vi">Google qua Coursera · Specialization</span><br><span class="en">Completed September 20, 2026</span><span class="vi">Hoàn thành 20/09/2026</span></p>
+     <a href="https://coursera.org/verify/specialization/YPGLLPDFZK56"><span class="en">Verify on Coursera</span><span class="vi">Xác minh trên Coursera</span></a>
+     <details><summary><span class="en">5 courses</span><span class="vi">5 khóa học</span></summary><ol translate="no"><li>Introduction to AI</li><li>Maximize Productivity With AI Tools</li><li>Discover the Art of Prompting</li><li>Use AI Responsibly</li><li>Stay Ahead of the AI Curve</li></ol></details>
+    </article>
+    <article class="cert">
+     <button type="button" aria-label="Enlarge the Google Data Analysis with Python certificate"><img src="img/cert3.jpg" width="812" height="627" loading="lazy" alt="Google Data Analysis with Python certificate issued to Truong Le Anh Tu"></button>
+     <h3>Google Data Analysis with Python</h3>
+     <p><span class="en">Google via Coursera · Specialization</span><span class="vi">Google qua Coursera · Specialization</span><br><span class="en">Completed September 17, 2026</span><span class="vi">Hoàn thành 17/09/2026</span></p>
+     <a href="https://coursera.org/verify/specialization/OHSSZJSOJBBJ"><span class="en">Verify on Coursera</span><span class="vi">Xác minh trên Coursera</span></a>
+     <details><summary><span class="en">6 courses</span><span class="vi">6 khóa học</span></summary><ol translate="no"><li>Hello, Python!</li><li>Functions and Conditional Statements</li><li>Loops and Strings</li><li>Data Structures in Python</li><li>Explore Raw Data</li><li>Clean Your Data</li></ol></details>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact" class="contact">
+  <div class="wrap head">
+   <div><span class="label"><span class="en">Get in touch</span><span class="vi">Liên lạc</span></span><h2><span class="en">Contact</span><span class="vi">Liên hệ</span></h2></div>
+   <div>
+    <p class="big"><a href="mailto:truongleanhtuk6@gmail.com">truongleanhtuk6@gmail.com</a></p>
+    <p><span class="en">Source code for both projects is on</span><span class="vi">Mã nguồn của cả hai dự án ở</span> <a href="https://github.com/tus269">GitHub</a>.</p>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Truong Le Anh Tu</span><span>github.com/tus269</span></div></footer>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+ <div class="bar"><span id="dlgT"></span><button type="button" id="dlgX"><span class="en">Close</span><span class="vi">Đóng</span></button></div>
+ <img id="dlgI" src="" alt="" width="812" height="627">
+</dialog>
+
+<script>
+{
+const root=document.documentElement,btns=[...document.querySelectorAll('.lang button')];
+const setLang=l=>{root.dataset.lang=l;root.lang=l;btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('lang',l)}catch(e){}};
+setLang(root.dataset.lang||'en');
+btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+
+const dlg=document.getElementById('dlg'),di=document.getElementById('dlgI');
+document.getElementById('certs').addEventListener('click',e=>{const b=e.target.closest('.cert>button');if(!b)return;const im=b.querySelector('img');di.src=im.src;di.alt=im.alt;document.getElementById('dlgT').textContent=b.parentNode.querySelector('h3').textContent;dlg.showModal()});
+document.getElementById('dlgX').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+const links=[...document.querySelectorAll('#nav a')];
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))},{rootMargin:'-35% 0px -60% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
+}
+</script>
+</body>
+</html>
