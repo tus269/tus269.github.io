@@ -87,6 +87,7 @@ ol.tl small{display:block;color:var(--mute);font-size:14px;font-weight:400;margi
 
 dl.skills{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 dl.skills div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+dl.skills div:last-child:nth-child(odd){grid-column:1/-1}
 dl.skills dt{font-weight:600;margin-bottom:10px;color:var(--ink)}
 dl.skills dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
 dl.skills dd span.t{font-size:13.5px;padding:4px 11px;border-radius:999px;background:#1f2630;border:1px solid #2c3440;color:#d3d7dd}
@@ -262,12 +263,10 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;flex-
    <div><span class="label"><span class="en">What I use</span><span class="vi">Công cụ tôi dùng</span></span><h2><span class="en">Skills</span><span class="vi">Kỹ năng</span></h2></div>
    <dl class="skills">
     <div><dt><span class="en">Languages</span><span class="vi">Ngôn ngữ</span></dt><dd><span class="t">TypeScript</span><span class="t">JavaScript</span><span class="t">Python</span><span class="t">SQL</span></dd></div>
-    <div><dt>Web</dt><dd><span class="t">React 19</span><span class="t">Node.js</span><span class="t">Tailwind CSS</span><span class="t">Vite</span><span class="t">Web Workers</span><span class="t">Pyodide (WebAssembly)</span></dd></div>
-    <div><dt><span class="en">Machine learning</span><span class="vi">Học máy</span></dt><dd><span class="en" style="display:contents"><span class="t">PyTorch</span><span class="t">timm</span><span class="t">knowledge distillation</span><span class="t">Grad-CAM</span></span><span class="vi" style="display:contents"><span class="t">PyTorch</span><span class="t">timm</span><span class="t">chưng cất tri thức</span><span class="t">Grad-CAM</span></span></dd></div>
-    <div><dt><span class="en">Data analysis</span><span class="vi">Phân tích dữ liệu</span></dt><dd><span class="t">NumPy</span><span class="t">pandas</span><span class="t">Jupyter</span><span class="t">Google Colab</span></dd></div>
-    <div><dt><span class="en">Databases & infra</span><span class="vi">CSDL & hạ tầng</span></dt><dd><span class="t">SQLite</span><span class="t">Turso (libSQL)</span><span class="t">Vercel</span><span class="t">Docker</span><span class="t">GitHub Actions</span></dd></div>
-    <div><dt><span class="en">Testing</span><span class="vi">Kiểm thử</span></dt><dd><span class="t">Vitest</span><span class="t">React Testing Library</span><span class="t">Playwright</span><span class="t">axe-core</span><span class="t">Lighthouse CI</span></dd></div>
-    <div><dt><span class="en">Research practice</span><span class="vi">Nghiên cứu</span></dt><dd><span class="en" style="display:contents"><span class="t">Preregistration</span><span class="t">seed-paired statistics</span><span class="t">LaTeX</span><span class="t">Quarto</span></span><span class="vi" style="display:contents"><span class="t">Đăng ký trước</span><span class="t">thống kê ghép cặp theo seed</span><span class="t">LaTeX</span><span class="t">Quarto</span></span></dd></div>
+    <div><dt>Web</dt><dd><span class="t">React 19</span><span class="t">Node.js</span><span class="t">Tailwind CSS</span><span class="t">Vite</span></dd></div>
+    <div><dt><span class="en">Machine learning</span><span class="vi">Học máy</span></dt><dd><span class="t">PyTorch</span><span class="t">timm</span></dd></div>
+    <div><dt><span class="en">Data analysis</span><span class="vi">Phân tích dữ liệu</span></dt><dd><span class="t">NumPy</span><span class="t">pandas</span><span class="t">Jupyter</span></dd></div>
+    <div><dt><span class="en">Databases & infra</span><span class="vi">CSDL & hạ tầng</span></dt><dd><span class="t">SQLite</span><span class="t">Turso (libSQL)</span><span class="t">Vercel</span><span class="t">Docker</span></dd></div>
    </dl>
   </div>
  </section>
