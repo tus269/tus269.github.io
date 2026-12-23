@@ -288,16 +288,14 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;flex-
       <div><b>167</b><span class="en">automated tests</span><span class="vi">test tự động</span></div>
       <div><b>$0</b><span class="en">monthly hosting</span><span class="vi">chi phí/tháng</span></div>
      </div>
-     <p><span class="en">An online judge for practising algorithms in Python and JavaScript, with an English and Vietnamese interface, XP and levels, a leaderboard and a discussion forum.</span><span class="vi">Online judge để luyện thuật toán bằng Python và JavaScript, giao diện tiếng Anh và tiếng Việt, có XP, cấp độ, bảng xếp hạng và diễn đàn.</span></p>
+     <p><span class="en">An online judge for practising algorithms in Python and JavaScript.</span><span class="vi">Online judge để luyện thuật toán bằng Python và JavaScript.</span></p>
      <ul class="en">
-      <li>Submissions run in the visitor's browser. The server sends test inputs only and keeps the expected outputs; 109 of the test cases are hidden.</li>
-      <li>A Gemini-based tutor gives hints; the server drops any reply that contains a complete solution.</li>
-      <li>One database interface over <code translate="no">node:sqlite</code> and Turso, with automated tests run against both drivers.</li>
+      <li>Code runs in the visitor's browser; grading stays on the server.</li>
+      <li>One database layer for SQLite and Turso, tested on both.</li>
      </ul>
      <ul class="vi">
-      <li>Bài nộp chạy ngay trên trình duyệt người dùng. Server chỉ gửi input và giữ lại output đúng; 109 test case được ẩn.</li>
-      <li>Trợ lý dùng Gemini chỉ đưa gợi ý; server loại bỏ mọi câu trả lời chứa lời giải hoàn chỉnh.</li>
-      <li>Một lớp CSDL dùng chung cho <code translate="no">node:sqlite</code> và Turso; bộ test tự động chạy trên cả hai driver.</li>
+      <li>Code chạy trên trình duyệt người dùng, còn chấm điểm ở server.</li>
+      <li>Một lớp CSDL dùng cho cả SQLite và Turso, được test trên cả hai.</li>
      </ul>
      <div class="links">
       <a href="https://codecampus-vn.vercel.app"><span class="en">Live demo</span><span class="vi">Xem demo</span></a>
@@ -321,20 +319,16 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;flex-
       <div><b>17</b><span class="en">preregistered addenda</span><span class="vi">phụ lục đăng ký trước</span></div>
       <div><b>1.6–4×</b><span class="en">EfficientNet-B0 CPU speed</span><span class="vi">tốc độ EfficientNet-B0 (CPU)</span></div>
      </div>
-     <p><span class="en">I trained MobileNetV4-Conv-Small on FaceForensics++ c23 and compared knowledge distillation from a frozen GenD CLIP ViT-L/14 teacher with four other training changes. Each follow-up session was specified in an addendum committed before it ran.</span><span class="vi">Tôi huấn luyện MobileNetV4-Conv-Small trên FaceForensics++ c23 và so sánh chưng cất tri thức từ teacher GenD CLIP ViT-L/14 (đóng băng) với bốn cách huấn luyện khác. Mỗi phiên chạy tiếp theo đều được mô tả trong một phụ lục commit trước khi chạy.</span></p>
+     <p><span class="en">A small MobileNetV4 model trained to spot deepfakes by learning from a much larger CLIP model.</span><span class="vi">Mô hình MobileNetV4 nhỏ học cách phát hiện deepfake từ một mô hình CLIP lớn hơn nhiều.</span></p>
      <div class="bars" id="bars">
-      <div class="t"><span class="en">Distillation gain over baseline, video AUROC points</span><span class="vi">Mức tăng AUROC (điểm, mức video) của chưng cất so với baseline</span></div>
-      <div class="r top"><span><span class="en">S1, registered</span><span class="vi">S1, đăng ký</span></span><span><i style="width:100%"></i></span><em>+3.41</em></div>
-      <div class="r"><span><span class="en">S6, new seeds</span><span class="vi">S6, seed mới</span></span><span><i style="width:23.2%"></i></span><em>+0.79</em></div>
-      <div class="r"><span><span class="en">S7, rerun</span><span class="vi">S7, chạy lại</span></span><span><i style="width:29.6%"></i></span><em>+1.01</em></div>
-      <div class="r"><span><span class="en">S10, rerun</span><span class="vi">S10, chạy lại</span></span><span><i style="width:38.4%"></i></span><em>+1.31</em></div>
-      <div class="r"><span><span class="en">S11, rerun</span><span class="vi">S11, chạy lại</span></span><span><i style="width:58.7%"></i></span><em>+2.00</em></div>
-      <div class="r"><span><span class="en">Four reruns, pooled</span><span class="vi">Gộp bốn lần lặp lại</span></span><span><i style="width:37.5%"></i></span><em>+1.28</em></div>
+      <div class="t"><span class="en">Gain in video AUROC, points</span><span class="vi">Mức tăng AUROC mức video (điểm)</span></div>
+      <div class="r top"><span><span class="en">Registered run</span><span class="vi">Lần chạy đăng ký</span></span><span><i style="width:100%"></i></span><em>+3.41</em></div>
+      <div class="r"><span><span class="en">Four replications</span><span class="vi">Bốn lần lặp lại</span></span><span><i style="width:37.5%"></i></span><em>+1.28</em></div>
      </div>
-     <p class="note"><span class="en">Mean of Celeb-DF v2, DFDC and DFDC Preview, seed-paired.</span><span class="vi">Trung bình trên Celeb-DF v2, DFDC và DFDC Preview, ghép cặp theo seed.</span></p>
-     <p><span class="en">The registered run gained 3.41 points. Four replications averaged 1.28 points (90% interval 0.66 to 1.90): above zero, but not clearly beyond the 1.5-point margin set in advance. With distillation, the small model matches EfficientNet-B0 at video level and runs 1.6 to 4 times as fast on one CPU thread, depending on the machine and runtime.</span><span class="vi">Lần chạy đăng ký tăng 3,41 điểm. Bốn lần lặp lại tăng trung bình 1,28 điểm (khoảng tin cậy 90% từ 0,66 đến 1,90): lớn hơn 0, nhưng chưa chắc chắn vượt ngưỡng 1,5 điểm đã đặt trước. Khi có chưng cất, mô hình nhỏ ngang EfficientNet-B0 ở mức video và đạt tốc độ gấp 1,6 đến 4 lần trên một luồng CPU, tùy máy và runtime.</span></p>
+     <p class="note"><span class="en">Mean of Celeb-DF v2, DFDC and DFDC Preview.</span><span class="vi">Trung bình trên Celeb-DF v2, DFDC và DFDC Preview.</span></p>
+     <p><span class="en">The gain shrank on replication, and I report both results. The small model matches EfficientNet-B0 at video level and runs faster on CPU.</span><span class="vi">Khi lặp lại, mức tăng nhỏ hơn; tôi báo cáo cả hai kết quả. Mô hình nhỏ ngang EfficientNet-B0 ở mức video và chạy nhanh hơn trên CPU.</span></p>
      <div class="links">
-      <a href="https://github.com/tus269/lightweight-deepfake-detection"><span class="en">Manuscript, notebooks and results</span><span class="vi">Bản thảo, notebook và kết quả</span></a>
+      <a href="https://github.com/tus269/lightweight-deepfake-detection"><span class="en">Code and results</span><span class="vi">Mã nguồn và kết quả</span></a>
      </div>
     </div>
    </article>
