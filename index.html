@@ -94,6 +94,8 @@ dl.skills dd span.t{font-size:13.5px;padding:4px 11px;border-radius:999px;backgr
 
 .proj{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(16px,2.6vw,28px);margin-bottom:28px}
 .proj:last-child{margin:0}
+.proj.solo{grid-template-columns:minmax(0,1fr)}
+.proj.solo p:last-child{margin-bottom:0}
 .proj figure{margin:0}
 .proj img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
 .proj figcaption{font-size:13px;color:var(--mute);padding-top:10px}
@@ -223,8 +225,8 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;flex-
   <div class="wrap head">
    <div><span class="label"><span class="en">Who I am</span><span class="vi">Tôi là ai</span></span><h2><span class="en">About</span><span class="vi">Giới thiệu</span></h2></div>
    <div class="about">
-    <p class="en">I am a third-year IT student. Both of my projects end in a measurable result: a judge that returns a verdict, a model that scores higher or doesn't.</p>
-    <p class="vi">Tôi là sinh viên năm ba ngành CNTT. Cả hai dự án của tôi đều có kết quả đo được: một hệ thống chấm trả về kết luận đúng sai, một mô hình có điểm cao hơn hoặc không.</p>
+    <p class="en">I am a third-year IT student. My two public projects end in a measurable result: a judge that returns a verdict, a model that scores higher or doesn't.</p>
+    <p class="vi">Tôi là sinh viên năm ba ngành CNTT. Hai dự án công khai của tôi đều có kết quả đo được: một hệ thống chấm trả về kết luận đúng sai, một mô hình có điểm cao hơn hoặc không.</p>
     <p class="en">On the web side I built CodeCampus with two teammates as a course project. It is an online judge that grades Python and JavaScript in the visitor's browser and runs on free hosting tiers. On the research side I ran a preregistered study of knowledge distillation for a 2.49M-parameter deepfake detector. The manuscript is in preparation and includes the replications that showed weaker gains.</p>
     <p class="vi">Về web, tôi cùng hai thành viên xây dựng CodeCampus trong một đồ án môn học. Đây là online judge chấm bài Python và JavaScript ngay trên trình duyệt của người dùng và vận hành trên các gói hosting miễn phí. Về nghiên cứu, tôi thực hiện một nghiên cứu đăng ký trước về chưng cất tri thức cho mô hình phát hiện deepfake 2,49 triệu tham số. Bản thảo đang được hoàn thiện và ghi lại cả những lần lặp lại cho kết quả yếu hơn.</p>
    </div>
@@ -332,6 +334,15 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;flex-
      </div>
     </div>
    </article>
+
+   <article class="proj solo">
+    <div>
+     <div class="kind"><span class="en">Research · manuscript in preparation</span><span class="vi">Nghiên cứu · bản thảo đang hoàn thiện</span></div>
+     <h3><span class="en">Routing Vietnamese text between a small model and an LLM</span><span class="vi">Định tuyến văn bản tiếng Việt giữa mô hình nhỏ và LLM</span></h3>
+     <div class="stack" translate="no">Python, PyTorch, Transformers, scikit-learn</div>
+     <p><span class="en">A study of when a small classifier should hand a text over to a large language model. Details will be added once the paper is public.</span><span class="vi">Nghiên cứu về việc khi nào mô hình phân loại nhỏ nên chuyển văn bản cho mô hình ngôn ngữ lớn. Chi tiết sẽ được bổ sung khi bài báo được công bố.</span></p>
+    </div>
+   </article>
   </div>
  </section>
 
@@ -369,7 +380,7 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;flex-
    <div><span class="label"><span class="en">Get in touch</span><span class="vi">Liên lạc</span></span><h2><span class="en">Contact</span><span class="vi">Liên hệ</span></h2></div>
    <div>
     <p class="big"><a href="mailto:truongleanhtuk6@gmail.com">truongleanhtuk6@gmail.com</a></p>
-    <p><span class="en">Source code for both projects is on</span><span class="vi">Mã nguồn của cả hai dự án ở</span> <a href="https://github.com/tus269">GitHub</a>.</p>
+    <p><span class="en">Source code for the public projects is on</span><span class="vi">Mã nguồn của các dự án công khai ở</span> <a href="https://github.com/tus269">GitHub</a>.</p>
    </div>
   </div>
  </section>
